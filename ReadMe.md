@@ -49,4 +49,3 @@ This repository contains **hands-on Kubernetes projects** focused on deploying r
 
 ---
 
-⚡ *This repo is actively maintained and updated as projects evolve.*

@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+  namespace: chat-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: frontend
+  template:
+    metadata:
+      labels:
+        app: frontend
+    spec:
+      containers:
+      - name: chatapp-frontend
+        image: "0x1luffy/3-tier-chat-app-kops:frontend-__IMAGE_TAG__"
+        ports:
+        - containerPort: 80
+        env:
+        - name: NODE_ENV
+          value: production
